@@ -1,0 +1,24 @@
+{
+  "timestamp": "20250917_130804",
+  "platform": {
+    "system": "Windows",
+    "release": "11",
+    "version": "10.0.26100",
+    "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "machine": "AMD64"
+  },
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.2",
+    "matplotlib": "3.10.6",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.16.2"
+  },
+  "gpu": {
+    "xgboost": "3.0.5",
+    "torch_cuda_available": true,
+    "torch_device": "NVIDIA GeForce RTX 5070 Ti"
+  },
+  "seed": 2025
+}
